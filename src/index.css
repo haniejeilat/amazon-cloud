@@ -1,13 +1,112 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html, body { 
+  width: 100%;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #eaeded;
+}
+
+#root {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* الهيدر العلوي */
+#header-container1 {
+  width: 100%;
+  height: 60px;
+  background-color: #0F1111;
+}
+
+#header-container2 {
+  width: 100%;
+  height: 40px;
+  background-color: #0F2222;
+}
+
+/* شبكة المنتجات */
+#main-container {
+  display: grid;
+  width: 100%;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 0 20px;
+  /* شبكة متكيفة تلقائياً مع حجم الشاشة */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* تنسيق كرت المنتج نفسه (box-0, box-1 ...) */
+[id^="box-"] {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+[id^="box-"]:hover {
+  transform: translateY(-3px);
+}
+
+/* تنسيق صورة المنتج */
+[id^="img-"] {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+/* تنسيق وصف المنتج */
+[id^="text-"] {
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #0F1111;
+  margin-bottom: 16px;
+  direction: rtl; /* لجعل النص العربي محاذى لليمين */
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* يكتفي بـ 3 أسطر لتوحيد ارتفاع الكروت */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* تنسيق زر الشراء/الإضافة */
+[id^="button-"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #F2C71D;
+  color: #0F1111;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+[id^="button-"]:hover {
+  background-color: #e3b811;
+}
+
+/* تعديلات للشاشات الصغيرة */
+@media (max-width: 600px) {
+  #main-container {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 0 10px;
+  }
+  #box-0 {
+    display: none;
+  }
 }
