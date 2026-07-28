@@ -48,6 +48,36 @@ public/
   manifest.json
   robots.txt
 src/
+  Amazon.com _ electronics_files/
+    11++B3A2NEL._SS200_.png
+    11rwZacZcFL.png
+    41JACWT-wWL._AC_UY218_.jpg
+    51cBUV8QY1L._AC_UY218_.jpg
+    51lGPGOkjUL._AC_UY218_.jpg
+    51Vs7ZwpSpL._AC_UY218_.jpg
+    61-7FkUAw-L._AC_UY218_.jpg
+    615Fw64sXDL._AC_UY218_.jpg
+    61gwIm-iSnL._AC_UY218_.jpg
+    61S27XQII3L._AC_UY218_.jpg
+    713BEhBxXWL._AC_UY218_.jpg
+    714hINuPoBL._AC_UY218_.jpg
+    717KVZ+HZOL._AC_UL320_.jpg
+    717Wh8lpS2L._AC_UY218_.jpg
+    71IE9dLBduL._AC_UY218_.jpg
+    71izIXUYy0L._AC_UY218_.jpg
+    71L00IbZyeL._AC_UL320_.jpg
+    71lL+5cwJLL._AC_UY218_.jpg
+    71lpDoHbdmL._AC_UY218_.jpg
+    71M3XVYabdL._AC_UY218_.jpg
+    71mZC6umtJL._AC_UL320_.jpg
+    71Ulw67OO9L._AC_UY218_.jpg
+    71yR7vu-z2L._AC_UL320_.jpg
+    81KbfCVWzUL._AC_UY218_.jpg
+    81n1T4CYfmL._AC_UY218_.jpg
+    81Q9vMNUOyL._AC_UY218_.jpg
+    81VbBu5dHeL._AC_UY218_.jpg
+    81YJ3xdT8-L._AC_UY218_.jpg
+    nav-sprite-global-1x-reorg-privacy._CB779528203_.png
   assets/
     images/
       11++B3A2NEL._SS200_.png
@@ -78,7 +108,19 @@ src/
       81Q9vMNUOyL._AC_UY218_.jpg
       81VbBu5dHeL._AC_UY218_.jpg
       81YJ3xdT8-L._AC_UY218_.jpg
+      amazonlogo.png
+      contact-form-main (1).zip
+      locationimage.png
       nav-sprite-global-1x-reorg-privacy._CB779528203_.png
+    required/
+      0.jpg
+      1.jpg
+      2.jpg
+      3.jpg
+      4.jpg
+      5.jpg
+      6.jpg
+      7.jpg
   App.js
   index.css
   index.js
@@ -171,137 +213,6 @@ User-agent: *
 Disallow:
 </file>
 
-<file path="src/App.js">
-import {React,useState,useEffect} from 'react'; 
-
-const setimages = import.meta.glob('./assets/images/*.{png,svg,webp,jpg,jpeg}',{eager:true});
-const images = Object.values(setimages).map(mode => mode.default);
-export default function App() {
-  const textlist = ["وولف بوكس منفضة هواء مضغوطة 50 من ميجا فلو، 110000 دورة في الدقيقة، 3 تروس قابلة للتعديل | كهربائي، منفاخ صغير، شحن سريع، الكمبيوتر، الكيبورد، المنزل، في الهواء الطلق، سيارة، وزن 0.20 كجم","شاحن حائط، واقي اندفاع، موسع منافذ كينليانف 5 مع 4 منافذ شحن USB، شريط طاقة ثلاثي الجوانب 1680J محول متعدد المقابس متباعد للمنزل والسفر والمكتب","فوربي لعبة قطيفة الكترونية صغيرة من دي جيه فوربليتس سمايلز ايه-لوت مع تأثيرات صوتية مضحكة قابلة للتمدد وموسيقى، تتحدث فوربيش، ابيض واصفر وزهري","سوني سماعات بلوتوث لاسلكية فوق الاذن مع ميكروفون، لون ازرق، WH-CH520 | تصميم مريح وخفيف الوزن، بطارية تصل إلى 50 ساعة مع شحن سريع، اتصال متعدد النقاط، مكالمات واضحة، تصميم دوار","جهاز عرض ذكي لتلفزيون روكو من اورزين مع واي فاي وبلوتوث، تلفزيون روكو مدمج، 1080P FHD، صوت دويبي، تركيز تلقائي وحجر كيستون، زووم، جهاز عرض صغير محمول للافلام للعب كرة القدم وكرة القدم","شاشة محمولة 15.6 انش FHD 1080P 60Hz USB C HDMI للالعاب IPS رفيعة للغاية مع غطاء ذكي ومكبرات صوت، خاصية التوصيل والتشغيل، شاشة خارجية للابتوب والكمبيوتر والجوال وماك (15.6 ان","امازون ايكو شو 5 (احدث موديل)، شاشة ذكية، مصممة لـ Alexa+، صوت جهوري مرتين وصوت أكثر وضوحا، لون فحمي","قلم ميتابين اير 8 لجهاز ابل ايباد 2018-2025، (عمر بطارية 20 ساعة)، شحن اسرع 10 دقائق، قلم ستايلس رفض راحة اليد لايباد a16/11/10/9/8/7/الجيل السادس، برو 12.9/11/13 انش M4"]
-  const DivBoxShortCut = () => {
-  return textlist.map((text,index) => {
-    return (<div key={index} id = {`box-${index}`}>
-    <img id = {`img-${index}`} src = {images[index]} alt=""/>
-    <p id = {`text-${index}`}>{text}</p>
-    <button id = {`button-${index}`}></button>  
-    </div>
-    );
-  });
-    };
-  
-
-  return (
-  <>
-   <div id = "header-container1"></div>
-   <div id = "header-container2"></div>
-   <div id = "main-container">
-        <DivBoxShortCut/>
-   </div>
-  </>
-  );
-
-}
-</file>
-
-<file path="src/index.css">
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-html,body { 
-  width: 100%;
-  height: 100%;
-  }
-#root{
-  display: flex;
-  width: 100%;
-  height: 100%;
-  justify-content: start;
-  align-items: center;
-  flex-direction: column;
-}
-#header-container1 {
-  width: 100%;
-  height: 7%;
-  background-color: #0F1111;
-}
-#header-container2{
-  width: 100%;
-  height: 5%;
-  background-color: #0F2222;
-}
-#main-container{
-  display: grid;
-  width: 100vw;
-  height: 88%;
-  grid-template-columns: 22% 22% 22% 22%;
-  
-  grid-auto-rows: 25%;
-  gap : 25px;
-  justify-content: center;
- 
-}
-[id^="img-"]{
-display: flex; 
-width: 50%;
-height: 25%;
-object-fit: contain;
-}
-[id^="text-"]{
-  display: flex;
-  width: 50%;
-  height: 50%;
-  
-  word-wrap: break-word;
-}
-[id^="button-"]{
-  display: flex;
-  width: 100%;
-  height: 25%;
-  background-color:#F2C71D;
-  color : black;
-  border:none;
-  border-radius: 16px;
-  object-fit: contain;
-}
-@media(max-width:1000px){
-
-  html,body{
-    width: auto;
-    }
-  #header-container1{
-  width: 100vw;
-  
-  }
-  #header-container2{
-    
-    width: 100vw;
-  }
-  #main-container{
-    width: 100%;
-    height: 88vh;
-  }
-  }
-</file>
-
-<file path="src/index.js">
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import { createBrowserRouter,RouterProvider } from 'react-router-dom';
-const router = createBrowserRouter([
-  {path :  "/", element:  <App />},
-]);
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-   <RouterProvider router = {router}/>
-  </React.StrictMode>
-);
-</file>
-
 <file path="src/setupTests.js">
 // jest-dom adds custom jest matchers for asserting on DOM nodes.
 // allows you to do things like:
@@ -334,50 +245,6 @@ import '@testing-library/jest-dom';
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-</file>
-
-<file path="package.json">
-{
-  "name": "task-frontend",
-  "version": "0.1.0",
-  "private": true,
-  "dependencies": {
-    "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.2",
-    "@testing-library/user-event": "^13.5.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.1",
-    "react-scripts": "5.0.1",
-    "repomix": "^1.17.0",
-    "web-vitals": "^2.1.4"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  }
-}
 </file>
 
 <file path="README.md">
@@ -451,6 +318,268 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+</file>
+
+<file path="src/App.js">
+import {React,useState,useEffect} from 'react'; 
+const setimages = require.context('./assets/images', false, /\.(png|jpe?g|svg|webp)$/);
+const images = setimages.keys().map(setimages);
+const setimages1 = require.context('./assets/required', false, /\.(png|jpe?g|svg|webp)$/);
+const images1 = setimages1.keys().map(setimages);
+export default function App() {
+  const textlist = ["وولف بوكس منفضة هواء مضغوطة 50 من ميجا فلو، 110000 دورة في الدقيقة، 3 تروس قابلة للتعديل | كهربائي، منفاخ صغير، شحن سريع، الكمبيوتر، الكيبورد، المنزل، في الهواء الطلق، سيارة، وزن 0.20 كجم","شاحن حائط، واقي اندفاع، موسع منافذ كينليانف 5 مع 4 منافذ شحن USB، شريط طاقة ثلاثي الجوانب 1680J محول متعدد المقابس متباعد للمنزل والسفر والمكتب","فوربي لعبة قطيفة الكترونية صغيرة من دي جيه فوربليتس سمايلز ايه-لوت مع تأثيرات صوتية مضحكة قابلة للتمدد وموسيقى، تتحدث فوربيش، ابيض واصفر وزهري","سوني سماعات بلوتوث لاسلكية فوق الاذن مع ميكروفون، لون ازرق، WH-CH520 | تصميم مريح وخفيف الوزن، بطارية تصل إلى 50 ساعة مع شحن سريع، اتصال متعدد النقاط، مكالمات واضحة، تصميم دوار","جهاز عرض ذكي لتلفزيون روكو من اورزين مع واي فاي وبلوتوث، تلفزيون روكو مدمج، 1080P FHD، صوت دويبي، تركيز تلقائي وحجر كيستون، زووم، جهاز عرض صغير محمول للافلام للعب كرة القدم وكرة القدم","شاشة محمولة 15.6 انش FHD 1080P 60Hz USB C HDMI للالعاب IPS رفيعة للغاية مع غطاء ذكي ومكبرات صوت، خاصية التوصيل والتشغيل، شاشة خارجية للابتوب والكمبيوتر والجوال وماك (15.6 ان","امازون ايكو شو 5 (احدث موديل)، شاشة ذكية، مصممة لـ Alexa+، صوت جهوري مرتين وصوت أكثر وضوحا، لون فحمي","قلم ميتابين اير 8 لجهاز ابل ايباد 2018-2025، (عمر بطارية 20 ساعة)، شحن اسرع 10 دقائق، قلم ستايلس رفض راحة اليد لايباد a16/11/10/9/8/7/الجيل السادس، برو 12.9/11/13 انش M4"]
+  const DivBoxShortCut = () => {
+  return textlist.map((text,index) => {
+    return (<div key={index} id = {`box-${index}`}>
+    <img id = {`img-${index}`} src = {images[index]} alt=""/>
+    <p id = {`text-${index}`}>{text}</p>
+    <button id = {`button-${index}`}>اضافة عربة الى عربة التسوق</button>  
+    </div>
+    );
+  });
+    };
+  
+
+  return (
+  <>
+   <div id = "header-container1">
+   <div id = "choose-location-text">
+    <div id = "header-text-sort">
+      <span id = "first-header"> التوصيل الى</span>
+      <span id = "second-header"> الاردن</span>
+    </div>
+    <img id = "logo-img" src = {images1[images1.length-2]}/>
+   </div>
+    <img id = "location-img" src = {images1[images1.length-3]}/>
+   
+   </div>
+   <div id = "header-container2"></div>
+   <div id = "main-container">
+        <DivBoxShortCut/>
+   </div>
+  </>
+  );
+
+}
+</file>
+
+<file path="src/index.css">
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body { 
+  width: 100%;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #eaeded;
+}
+
+#root {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* الهيدر العلوي */
+#header-container1 {
+  width: 100%;
+  height: 65px;
+  background-color: #141A23;
+  display:flex;
+  flex-direction: row;
+  gap:5px;
+  justify-content: center;
+  
+}
+
+#choose-location-text{
+  display:flex;
+  flex-direction: row;
+  width: 10%;
+  height: 100%;
+  align-items: center;
+  margin-left: auto;
+  justify-content: end;
+}
+#header-text-sort{
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding : 10px 0px;
+}
+
+
+#header-container2 {
+  width: 100%;
+  height: 55px;
+  background-color: #0F2222;
+}
+
+/* شبكة المنتجات */
+#main-container {
+  display: grid;
+  width: 100%;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 0 20px;
+  /* شبكة متكيفة تلقائياً مع حجم الشاشة */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* تنسيق كرت المنتج نفسه (box-0, box-1 ...) */
+[id^="box-"] {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+[id^="box-"]:hover {
+  transform: translateY(-3px);
+}
+
+/* تنسيق صورة المنتج */
+[id^="img-"] {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+/* تنسيق وصف المنتج */
+[id^="text-"] {
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #0F1111;
+  margin-bottom: 16px;
+  direction: rtl; /* لجعل النص العربي محاذى لليمين */
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* يكتفي بـ 3 أسطر لتوحيد ارتفاع الكروت */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* تنسيق زر الشراء/الإضافة */
+[id^="button-"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #F2C71D;
+  color: #0F1111;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+[id^="button-"]:hover {
+  background-color: #e3b811;
+}
+
+#logo-img{
+ display: flex;
+  width: 30%;
+  align-items: end;
+ height: 100%; 
+ padding: 8px 15px 0px 0px ;
+ }
+ #first-header{
+ font-weight: 400;
+ color : rgb(91,91,91);
+ }
+ #second-header{
+ font-weight: 700; 
+ color : white;
+ margin-left: auto;
+ }
+/* تعديلات للشاشات الصغيرة */
+@media (max-width: 600px) {
+  #main-container {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 0 10px;
+  }
+  #box-0 {
+    display: none;
+  }
+  
+}
+</file>
+
+<file path="src/index.js">
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import App from './App';
+import { createBrowserRouter,RouterProvider } from 'react-router-dom';
+const router = createBrowserRouter([
+  {path :  "/", element:  <App />},
+]);
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+   <RouterProvider router = {router}/>
+  </React.StrictMode>
+);
+</file>
+
+<file path="package.json">
+{
+  "name": "task-frontend",
+  "hamepage": " https://haniejeilat.github.io/amazon-cloud/",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "gh-pages": "^6.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.1",
+    "react-scripts": "5.0.1",
+    "repomix": "^1.17.0",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
 </file>
 
 </files>

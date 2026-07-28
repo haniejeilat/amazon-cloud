@@ -21,13 +21,35 @@ html, body {
 /* الهيدر العلوي */
 #header-container1 {
   width: 100%;
-  height: 60px;
-  background-color: #0F1111;
+  height: 65px;
+  background-color: #141A23;
+  display:flex;
+  flex-direction: row;
+  gap:5px;
+  justify-content: center;
+  
 }
+
+#choose-location-text{
+  display:flex;
+  flex-direction: row;
+  width: 10%;
+  height: 100%;
+  align-items: center;
+  margin-left: auto;
+  justify-content: end;
+}
+#header-text-sort{
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding : 10px 0px;
+}
+
 
 #header-container2 {
   width: 100%;
-  height: 40px;
+  height: 55px;
   background-color: #0F2222;
 }
 
@@ -99,6 +121,22 @@ html, body {
   background-color: #e3b811;
 }
 
+#logo-img{
+ display: flex;
+  width: 30%;
+  align-items: end;
+ height: 100%; 
+ padding: 8px 15px 0px 0px ;
+ }
+ #first-header{
+ font-weight: 400;
+ color : rgb(91,91,91);
+ }
+ #second-header{
+ font-weight: 700; 
+ color : white;
+ margin-left: auto;
+ }
 /* تعديلات للشاشات الصغيرة */
 @media (max-width: 600px) {
   #main-container {
@@ -109,4 +147,5 @@ html, body {
   #box-0 {
     display: none;
   }
+  
 }
