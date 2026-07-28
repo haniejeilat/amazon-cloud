@@ -1,17 +1,36 @@
 {
   "files": {
-    "main.css": "/static/css/main.a4cd13ec.css",
-    "main.js": "/static/js/main.e40ab492.js",
-    "static/media/5.jpg": "/static/media/5.21d83212cb4768401ac6.jpg",
-    "static/media/7.jpg": "/static/media/7.ba13fe8cd3d3630029e5.jpg",
-    "static/media/4.jpg": "/static/media/4.451357f8668933746233.jpg",
-    "static/media/2.jpg": "/static/media/2.a4e068141e3247879182.jpg",
-    "index.html": "/index.html",
-    "main.a4cd13ec.css.map": "/static/css/main.a4cd13ec.css.map",
-    "main.e40ab492.js.map": "/static/js/main.e40ab492.js.map"
+    "main.css": "/amazon-cloud/static/css/main.27f6d3e0.css",
+    "main.js": "/amazon-cloud/static/js/main.35f6eec2.js",
+    "static/media/71L00IbZyeL._AC_UL320_.jpg": "/amazon-cloud/static/media/71L00IbZyeL._AC_UL320_.b9b0e3e7acedbb615151.jpg",
+    "static/media/nav-sprite-global-1x-reorg-privacy._CB779528203_.png": "/amazon-cloud/static/media/nav-sprite-global-1x-reorg-privacy._CB779528203_.716114ca6d857e84c759.png",
+    "static/media/5.jpg": "/amazon-cloud/static/media/5.21d83212cb4768401ac6.jpg",
+    "static/media/81Q9vMNUOyL._AC_UY218_.jpg": "/amazon-cloud/static/media/81Q9vMNUOyL._AC_UY218_.21d83212cb4768401ac6.jpg",
+    "static/media/71mZC6umtJL._AC_UL320_.jpg": "/amazon-cloud/static/media/71mZC6umtJL._AC_UL320_.0fa387b727dfac006752.jpg",
+    "static/media/71yR7vu-z2L._AC_UL320_.jpg": "/amazon-cloud/static/media/71yR7vu-z2L._AC_UL320_.49a534216175eee4a281.jpg",
+    "static/media/717KVZ+HZOL._AC_UL320_.jpg": "/amazon-cloud/static/media/717KVZ+HZOL._AC_UL320_.377ec05b0b2bcf0cd2f2.jpg",
+    "static/media/714hINuPoBL._AC_UY218_.jpg": "/amazon-cloud/static/media/714hINuPoBL._AC_UY218_.72aaad25efd4b33f98a3.jpg",
+    "static/media/7.jpg": "/amazon-cloud/static/media/7.ba13fe8cd3d3630029e5.jpg",
+    "static/media/81VbBu5dHeL._AC_UY218_.jpg": "/amazon-cloud/static/media/81VbBu5dHeL._AC_UY218_.ba13fe8cd3d3630029e5.jpg",
+    "static/media/81n1T4CYfmL._AC_UY218_.jpg": "/amazon-cloud/static/media/81n1T4CYfmL._AC_UY218_.456dd86371dc95cc4b49.jpg",
+    "static/media/81YJ3xdT8-L._AC_UY218_.jpg": "/amazon-cloud/static/media/81YJ3xdT8-L._AC_UY218_.d30b91a083c6e0d3ced8.jpg",
+    "static/media/71Ulw67OO9L._AC_UY218_.jpg": "/amazon-cloud/static/media/71Ulw67OO9L._AC_UY218_.8cc24ffc751387d06611.jpg",
+    "static/media/4.jpg": "/amazon-cloud/static/media/4.451357f8668933746233.jpg",
+    "static/media/71M3XVYabdL._AC_UY218_.jpg": "/amazon-cloud/static/media/71M3XVYabdL._AC_UY218_.451357f8668933746233.jpg",
+    "static/media/61gwIm-iSnL._AC_UY218_.jpg": "/amazon-cloud/static/media/61gwIm-iSnL._AC_UY218_.54969b9d3987d6e94162.jpg",
+    "static/media/71lpDoHbdmL._AC_UY218_.jpg": "/amazon-cloud/static/media/71lpDoHbdmL._AC_UY218_.e83a4f7d5d4da5fb2332.jpg",
+    "static/media/71IE9dLBduL._AC_UY218_.jpg": "/amazon-cloud/static/media/71IE9dLBduL._AC_UY218_.2627c6c5388abcd283c3.jpg",
+    "static/media/71izIXUYy0L._AC_UY218_.jpg": "/amazon-cloud/static/media/71izIXUYy0L._AC_UY218_.ca8ac329b7bb9a7d6019.jpg",
+    "static/media/61-7FkUAw-L._AC_UY218_.jpg": "/amazon-cloud/static/media/61-7FkUAw-L._AC_UY218_.dc8d842abe946ae731ab.jpg",
+    "static/media/717Wh8lpS2L._AC_UY218_.jpg": "/amazon-cloud/static/media/717Wh8lpS2L._AC_UY218_.88ad0ff13d8fa52d99cc.jpg",
+    "static/media/2.jpg": "/amazon-cloud/static/media/2.a4e068141e3247879182.jpg",
+    "static/media/81KbfCVWzUL._AC_UY218_.jpg": "/amazon-cloud/static/media/81KbfCVWzUL._AC_UY218_.a4e068141e3247879182.jpg",
+    "index.html": "/amazon-cloud/index.html",
+    "main.27f6d3e0.css.map": "/amazon-cloud/static/css/main.27f6d3e0.css.map",
+    "main.35f6eec2.js.map": "/amazon-cloud/static/js/main.35f6eec2.js.map"
   },
   "entrypoints": [
-    "static/css/main.a4cd13ec.css",
-    "static/js/main.e40ab492.js"
+    "static/css/main.27f6d3e0.css",
+    "static/js/main.35f6eec2.js"
   ]
 }
