@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/amazon-cloud/static/css/main.27f6d3e0.css",
-    "main.js": "/amazon-cloud/static/js/main.35f6eec2.js",
+    "main.js": "/amazon-cloud/static/js/main.9ecb2a9d.js",
     "static/media/71L00IbZyeL._AC_UL320_.jpg": "/amazon-cloud/static/media/71L00IbZyeL._AC_UL320_.b9b0e3e7acedbb615151.jpg",
     "static/media/nav-sprite-global-1x-reorg-privacy._CB779528203_.png": "/amazon-cloud/static/media/nav-sprite-global-1x-reorg-privacy._CB779528203_.716114ca6d857e84c759.png",
     "static/media/5.jpg": "/amazon-cloud/static/media/5.21d83212cb4768401ac6.jpg",
@@ -27,10 +27,10 @@
     "static/media/81KbfCVWzUL._AC_UY218_.jpg": "/amazon-cloud/static/media/81KbfCVWzUL._AC_UY218_.a4e068141e3247879182.jpg",
     "index.html": "/amazon-cloud/index.html",
     "main.27f6d3e0.css.map": "/amazon-cloud/static/css/main.27f6d3e0.css.map",
-    "main.35f6eec2.js.map": "/amazon-cloud/static/js/main.35f6eec2.js.map"
+    "main.9ecb2a9d.js.map": "/amazon-cloud/static/js/main.9ecb2a9d.js.map"
   },
   "entrypoints": [
     "static/css/main.27f6d3e0.css",
-    "static/js/main.35f6eec2.js"
+    "static/js/main.9ecb2a9d.js"
   ]
 }
