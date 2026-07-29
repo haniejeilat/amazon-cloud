@@ -137,8 +137,8 @@ html, body {
  color : white;
  margin-left: auto;
  }
-/* تعديلات للشاشات الصغيرة */
-@media (max-width: 600px) {
+
+@media (max-width: 1000px) {
   #main-container {
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
     gap: 12px;
@@ -147,5 +147,29 @@ html, body {
   #box-0 {
     display: none;
   }
-  
+  #logo-img{
+    width: 25%;
+    padding: 0;
+  }
+  #first-header{
+    display: -webkit-box;
+    height: 1fr;
+    width: 100%;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+  }
+  #second-header{
+    height: 2fr;
+  }
+  #header-text-sort{
+    display: flex;
+    align-self: start;
+    height: 80%;
+    width: 75%;
+    padding: 0;
+  }
+ #choose-location-text{
+  width: 30%;
+
+ } 
 }
